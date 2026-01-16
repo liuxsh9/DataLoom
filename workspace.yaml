@@ -1,0 +1,7 @@
+# Dagster workspace configuration
+# This file tells Dagster where to find your code definitions
+
+load_from:
+  - python_module:
+      module_name: dataloom.definitions
+      working_directory: .
